@@ -53,7 +53,7 @@ Other users only see what you decide to show: on Match, the owner's first name, 
 
 ## 5. Where your data is
 
-Our servers and database are located in Peru. Some providers may process data outside your country; in that case we apply the safeguards required by the applicable law. Processing is governed by Law No. 29733, the Personal Data Protection Law, and its Regulations (Supreme Decree No. 003-2013-JUS).
+Our application servers are located in the United States (Oregon, Render) and our database in Asia-Pacific (Tokyo, TiDB Cloud). Some providers also process data in the United States: Anthropic (receipt reading for Pro users), Expo (notifications), RevenueCat (subscriptions) and Google AdMob (ads). Therefore, your data is transferred outside Peru. For these transfers we adopt the safeguards required by Law No. 29733 and its Regulations. [VERIFY WITH LAWYER] Processing is governed by Law No. 29733, the Personal Data Protection Law, and its Regulations (Supreme Decree No. 003-2013-JUS).
 
 ## 6. How long we keep your data
 

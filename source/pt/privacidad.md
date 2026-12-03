@@ -53,7 +53,7 @@ Outros usuários veem apenas o que você decide mostrar: no Match, o primeiro no
 
 ## 5. Onde estão seus dados
 
-Os servidores e o banco de dados estão em Peru. Alguns fornecedores podem tratar dados fora do seu país; nesse caso aplicamos as garantias exigidas pela lei aplicável. O tratamento é regido pela Lei n.º 29733, Lei de Proteção de Dados Pessoais, e pelo seu Regulamento (Decreto Supremo n.º 003-2013-JUS).
+Os servidores da aplicação estão nos Estados Unidos (Oregon, Render) e o banco de dados na Ásia-Pacífico (Tóquio, TiDB Cloud). Alguns fornecedores também tratam dados nos Estados Unidos: Anthropic (leitura de recibos de usuários Pro), Expo (notificações), RevenueCat (assinaturas) e Google AdMob (anúncios). Por isso, seus dados são transferidos para fora do Peru. Para essas transferências adotamos as garantias exigidas pela Lei n.º 29733 e pelo seu Regulamento. [VERIFICAR COM ADVOGADO] O tratamento é regido pela Lei n.º 29733, Lei de Proteção de Dados Pessoais, e pelo seu Regulamento (Decreto Supremo n.º 003-2013-JUS).
 
 ## 6. Por quanto tempo guardamos seus dados
 

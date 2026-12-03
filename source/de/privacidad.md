@@ -53,7 +53,7 @@ Andere Nutzer sehen nur, was Sie zur Anzeige freigeben: bei Match den Vornamen d
 
 ## 5. Wo sich Ihre Daten befinden
 
-Die Server und die Datenbank befinden sich in Peru. Einige Dienstleister können Daten außerhalb Ihres Landes verarbeiten; in diesem Fall wenden wir die nach dem anwendbaren Recht erforderlichen Garantien an. Die Verarbeitung unterliegt dem Gesetz Nr. 29733 (Datenschutzgesetz, Ley de Protección de Datos Personales) und seiner Verordnung (Decreto Supremo Nr. 003-2013-JUS).
+Die Anwendungsserver befinden sich in den Vereinigten Staaten (Oregon, Render), die Datenbank im asiatisch-pazifischen Raum (Tokio, TiDB Cloud). Einige Dienstleister verarbeiten Daten zusätzlich in den Vereinigten Staaten: Anthropic (Auslesen von Belegen für Pro-Nutzer), Expo (Benachrichtigungen), RevenueCat (Abonnements) und Google AdMob (Werbung). Daher werden Ihre Daten außerhalb von Peru übermittelt. Für diese Übermittlungen treffen wir die Garantien, die das Gesetz Nr. 29733 und seine Verordnung verlangen. [MIT RECHTSANWALT PRÜFEN] Die Verarbeitung unterliegt dem Gesetz Nr. 29733 (Datenschutzgesetz, Ley de Protección de Datos Personales) und seiner Verordnung (Decreto Supremo Nr. 003-2013-JUS).
 
 ## 6. Wie lange wir Ihre Daten speichern
 

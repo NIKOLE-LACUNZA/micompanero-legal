@@ -53,7 +53,7 @@ Gli altri utenti vedono solo ciò che Lei decide di mostrare: in Match, il nome 
 
 ## 5. Dove si trovano i dati
 
-I server e il database si trovano in Perù. Alcuni fornitori possono trattare dati al di fuori del Suo paese; in tal caso applichiamo le garanzie richieste dalla legge applicabile. Il trattamento è disciplinato dalla Legge n. 29733, Legge sulla protezione dei dati personali, e dal relativo Regolamento (Decreto Supremo n. 003-2013-JUS).
+I server dell'applicazione si trovano negli Stati Uniti (Oregon, Render) e il database nell'area Asia-Pacifico (Tokyo, TiDB Cloud). Alcuni fornitori trattano dati anche negli Stati Uniti: Anthropic (lettura delle ricevute per gli utenti Pro), Expo (notifiche), RevenueCat (abbonamenti) e Google AdMob (annunci). Pertanto i dati sono trasferiti al di fuori del Perù. Per tali trasferimenti adottiamo le garanzie richieste dalla Legge n. 29733 e dal relativo Regolamento. [VERIFICARE CON L'AVVOCATO] Il trattamento è disciplinato dalla Legge n. 29733, Legge sulla protezione dei dati personali, e dal relativo Regolamento (Decreto Supremo n. 003-2013-JUS).
 
 ## 6. Per quanto tempo conserviamo i dati
 

@@ -53,7 +53,7 @@ Otros usuarios solo ven lo que decides mostrar: en Match, nombre de pila del due
 
 ## 5. Dónde están tus datos
 
-Los servidores y la base de datos están en Perú. Algunos proveedores pueden tratar datos fuera de tu país; en ese caso aplicamos las garantías que exige la ley aplicable. El tratamiento se rige por la Ley N.º 29733, Ley de Protección de Datos Personales, y su Reglamento (Decreto Supremo N.º 003-2013-JUS).
+Los servidores de la aplicación están en Estados Unidos (Oregón, Render) y la base de datos en Asia-Pacífico (Tokio, TiDB Cloud). Algunos proveedores también tratan datos en Estados Unidos: Anthropic (lectura de recibos de usuarios Pro), Expo (notificaciones), RevenueCat (suscripciones) y Google AdMob (anuncios). Por ello, tus datos se transfieren fuera de Perú. Para estas transferencias adoptamos las garantías que exigen la Ley N.º 29733 y su Reglamento. [VERIFICAR CON ABOGADO] El tratamiento se rige por la Ley N.º 29733, Ley de Protección de Datos Personales, y su Reglamento (Decreto Supremo N.º 003-2013-JUS).
 
 ## 6. Cuánto tiempo guardamos tus datos
 

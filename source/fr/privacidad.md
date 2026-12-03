@@ -53,7 +53,7 @@ Les autres utilisateurs ne voient que ce que vous décidez d'afficher : sur Matc
 
 ## 5. Localisation de vos données
 
-Les serveurs et la base de données se trouvent à Pérou. Certains prestataires peuvent traiter des données en dehors de votre pays ; le cas échéant, nous appliquons les garanties exigées par le droit applicable. Le traitement est régi par la loi n° 29733, loi sur la protection des données personnelles, et son règlement (décret suprême n° 003-2013-JUS).
+Les serveurs de l'application se trouvent aux États-Unis (Oregon, Render) et la base de données dans la zone Asie-Pacifique (Tokyo, TiDB Cloud). Certains prestataires traitent aussi des données aux États-Unis : Anthropic (lecture des reçus des comptes Pro), Expo (notifications), RevenueCat (abonnements) et Google AdMob (publicités). Vos données sont donc transférées hors du Pérou. Pour ces transferts, nous appliquons les garanties exigées par la loi n° 29733 et son règlement. [À VÉRIFIER AVEC UN AVOCAT] Le traitement est régi par la loi n° 29733, loi sur la protection des données personnelles, et son règlement (décret suprême n° 003-2013-JUS).
 
 ## 6. Durée de conservation
 

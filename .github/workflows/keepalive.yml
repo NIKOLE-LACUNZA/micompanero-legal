@@ -1,0 +1,33 @@
+name: keepalive
+
+# Pings the public health endpoints so the free-tier backend does not sleep.
+# The job fails when an endpoint does not answer HTTP 200 within 60 seconds,
+# so an outage shows up as a failed run. No secrets are used.
+
+on:
+  schedule:
+    - cron: "*/12 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ping persha-back health endpoint
+        run: |
+          code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 60 "https://persha-back.onrender.com/healthz" || echo "000")
+          echo "https://persha-back.onrender.com/healthz -> HTTP $code"
+          test "$code" = "200"
+
+      - name: Ping OCR health URL (optional)
+        if: ${{ vars.OCR_HEALTH_URL != '' }}
+        env:
+          OCR_HEALTH_URL: ${{ vars.OCR_HEALTH_URL }}
+        run: |
+          code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 60 "$OCR_HEALTH_URL" || echo "000")
+          echo "OCR_HEALTH_URL -> HTTP $code"
+          test "$code" = "200"

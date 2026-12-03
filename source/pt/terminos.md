@@ -54,6 +54,16 @@ Na medida permitida por lei, o MiCompañero não responde por danos indiretos ne
 
 Podemos modificar estes termos. Avisaremos dentro do aplicativo e as novas condições passam a valer a partir dessa data.
 
-## 11. Lei aplicável e contato
+## 11. Interações entre usuários e Match
+
+- O MiCompañero é uma plataforma que conecta tutores de pets. Não é parte de nenhum acordo, cruzamento, venda, passeio, encontro ou transação entre usuários, e não garante a identidade, a honestidade nem o comportamento de nenhum usuário.
+- Cada usuário é o único responsável por suas decisões, pela saúde e bem-estar dos seus pets, pelos acordos que faz e pelos riscos de qualquer encontro. Recomendamos verificar a outra pessoa, encontrar-se em locais públicos e revisar a saúde do pet com um veterinário antes de qualquer cruzamento ou passeio.
+- É proibido usar o Match para venda de animais, cobrança por monta, criadouros com fins lucrativos, assédio ou compartilhar dados de contato para fechar negócios fora do aplicativo. O conteúdo que descumprir essas regras pode ser ocultado ou removido, e a conta pode ser suspensa.
+- Os usuários podem denunciar publicações, mensagens e perfis pelo aplicativo. O MiCompañero analisará as denúncias, pode ocultar conteúdos de forma preventiva e aplicar medidas (advertências, suspensão do acesso ao Match ou da conta). As decisões de moderação são tomadas de boa-fé e não constituem garantia de resultado.
+- Na medida permitida pela lei e sem excluir direitos irrenunciáveis dos consumidores, o MiCompañero não responde por danos, perdas, lesões, doenças, descumprimentos ou quaisquer outros prejuízos decorrentes da interação entre usuários.
+- As publicações e mensagens são de responsabilidade de quem as escreve. Não se deve publicar informações falsas, dados de terceiros nem fotografias que não sejam do pet do próprio usuário.
+- Quem não tiver idade legal para contratar não pode usar o Match. Ao usar o Match, o usuário confirma que é maior de idade.
+
+## 12. Lei aplicável e contato
 
 Estes termos são regidos pelas leis de Peru e pelos tribunais de Lima. Contato: ivanlacunza0872@gmail.com · El Polo 1050, Monterrico, Santiago de Surco, Lima, Perú.

@@ -54,6 +54,16 @@ To the extent permitted by law, MiCompañero is not liable for indirect damages 
 
 We may modify these terms. We will notify you within the app and the new conditions will apply from that date.
 
-## 11. Governing law and contact
+## 11. Interactions between users and Match
+
+- MiCompañero is a platform that connects pet owners. It is not a party to any agreement, mating, sale, walk, meeting or transaction between users, and it does not guarantee the identity, honesty or behaviour of any user.
+- Each user is solely responsible for their own decisions, for the health and welfare of their pets, for the agreements they make and for the risks of any meeting. We recommend verifying the other person, meeting in public places and having a veterinarian check the pet's health before any mating or walk.
+- It is forbidden to use Match for animal sales, charging a fee for mating, for-profit breeding, harassment, or sharing contact details to close deals outside the app. Content that breaks these rules may be hidden or deleted, and the account may be suspended.
+- Users can report posts, messages and profiles from the app. MiCompañero will review reports, may hide content as a precaution and apply measures (warnings, suspension of access to Match or of the account). Moderation decisions are made in good faith and do not guarantee any particular outcome.
+- To the extent permitted by law and without excluding consumers' non-waivable rights, MiCompañero is not liable for damages, losses, injuries, illnesses, breaches or any other harm arising from interaction between users.
+- Posts and messages are the responsibility of whoever writes them. False information, third-party data or photos that are not of the user's own pet must not be published.
+- Anyone who is not of legal age to enter into contracts may not use Match. By using Match, the user confirms that they are of legal age.
+
+## 12. Governing law and contact
 
 These terms are governed by the laws of Peru and the courts of Lima. Contact: ivanlacunza0872@gmail.com · El Polo 1050, Monterrico, Santiago de Surco, Lima, Perú.

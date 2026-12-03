@@ -49,7 +49,7 @@ Nous faisons appel à des prestataires qui traitent les données pour notre comp
 - **Google AdMob** (publicités dans l'offre gratuite).
 - **Culqi** (paiements de la boutique et des rendez-vous, lorsqu'ils seront actifs). [À CONFIRMER]
 
-Les autres utilisateurs ne voient que ce que vous décidez d'afficher : sur Match, le prénom du propriétaire, les données publiques de l'animal et, en cas de match, les messages échangés.
+Les autres utilisateurs ne voient que ce que vous décidez d'afficher : sur Match, le prénom du propriétaire, les données publiques de l'animal et, en cas de match, les messages échangés. Les autres utilisateurs voient le prénom du propriétaire ainsi que les données publiques et les photos de l'animal ; les messages sont conservés pour permettre la modération et les signalements, et ne sont examinés que lorsqu'ils font l'objet d'un signalement ou en cas d'obligation légale.
 
 ## 5. Localisation de vos données
 

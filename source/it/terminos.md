@@ -54,6 +54,16 @@ Nella misura consentita dalla legge, MiCompañero non risponde dei danni indiret
 
 Possiamo modificare questi termini. La avviseremo nell'app e le nuove condizioni si applicheranno da tale data.
 
-## 11. Legge applicabile e contatto
+## 11. Interazioni tra utenti e Match
+
+- MiCompañero è una piattaforma che mette in contatto proprietari di animali domestici. Non è parte di alcun accordo, accoppiamento, vendita, passeggiata, incontro o transazione tra utenti e non garantisce l'identità, l'onestà né il comportamento di alcun utente.
+- Ogni utente è l'unico responsabile delle proprie decisioni, della salute e del benessere dei propri animali, degli accordi che stipula e dei rischi di qualsiasi incontro. Raccomandiamo di verificare l'altra persona, di incontrarsi in luoghi pubblici e di far controllare la salute dell'animale da un veterinario prima di qualsiasi accoppiamento o passeggiata.
+- È vietato usare Match per la vendita di animali, la richiesta di compensi per la monta, allevamenti a scopo di lucro, molestie o la condivisione di recapiti per concludere operazioni al di fuori dell'app. I contenuti che violano queste regole possono essere nascosti o eliminati, e l'account può essere sospeso.
+- Gli utenti possono segnalare post, messaggi e profili dall'app. MiCompañero esaminerà le segnalazioni, potrà nascondere preventivamente i contenuti e applicare provvedimenti (avvertimenti, sospensione dell'accesso a Match o dell'account). Le decisioni di moderazione sono prese in buona fede e non costituiscono garanzia di un determinato esito.
+- Nei limiti consentiti dalla legge e senza escludere i diritti irrinunciabili dei consumatori, MiCompañero non risponde di danni, perdite, lesioni, malattie, inadempimenti né di qualsiasi altro pregiudizio derivante dall'interazione tra utenti.
+- Post e messaggi sono sotto la responsabilità di chi li scrive. Non si devono pubblicare informazioni false, dati di terzi né fotografie che non ritraggano l'animale dell'utente.
+- Chi non ha l'età legale per contrarre non può usare Match. Utilizzando Match, l'utente conferma di essere maggiorenne.
+
+## 12. Legge applicabile e contatto
 
 Questi termini sono regolati dalle leggi di Perù e dai tribunali di Lima. Contatto: ivanlacunza0872@gmail.com · El Polo 1050, Monterrico, Santiago de Surco, Lima, Perú.

@@ -49,7 +49,7 @@ Wir setzen Dienstleister ein, die Daten in unserem Auftrag verarbeiten:
 - **Google AdMob** (Anzeigen im kostenlosen Tarif).
 - **Culqi** (Zahlungen im Store und für Termine, sofern aktiv). [BESTÄTIGEN]
 
-Andere Nutzer sehen nur, was Sie zur Anzeige freigeben: bei Match den Vornamen des Halters, öffentliche Daten des Haustiers und bei einem Match die ausgetauschten Nachrichten.
+Andere Nutzer sehen nur, was Sie zur Anzeige freigeben: bei Match den Vornamen des Halters, öffentliche Daten des Haustiers und bei einem Match die ausgetauschten Nachrichten. Andere Nutzer sehen den Vornamen des Halters sowie die öffentlichen Daten und Fotos des Haustiers; Nachrichten werden gespeichert, um Moderation und Meldungen zu ermöglichen, und nur geprüft, wenn sie gemeldet werden oder eine gesetzliche Pflicht besteht.
 
 ## 5. Wo sich Ihre Daten befinden
 

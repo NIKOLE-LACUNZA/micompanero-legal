@@ -49,7 +49,7 @@ Usamos fornecedores que tratam dados em nosso nome:
 - **Google AdMob** (anúncios no plano gratuito).
 - **Culqi** (pagamentos da loja e de consultas, quando estiverem ativos). [VERIFICAR]
 
-Outros usuários veem apenas o que você decide mostrar: no Match, o primeiro nome do tutor, os dados públicos do pet e, ao haver match, as mensagens trocadas.
+Outros usuários veem apenas o que você decide mostrar: no Match, o primeiro nome do tutor, os dados públicos do pet e, ao haver match, as mensagens trocadas. Outros usuários veem seu primeiro nome e os dados públicos e fotos do pet, e as mensagens são armazenadas para permitir a moderação e as denúncias, sendo revisadas somente quando alguém as denuncia ou por exigência legal.
 
 ## 5. Onde estão seus dados
 

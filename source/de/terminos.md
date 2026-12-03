@@ -54,6 +54,16 @@ Soweit gesetzlich zulässig, haftet MiCompañero nicht für indirekte Schäden o
 
 Wir können diese Bedingungen ändern. Wir informieren Sie in der App, und die neuen Bedingungen gelten ab diesem Datum.
 
-## 11. Anwendbares Recht und Kontakt
+## 11. Interaktionen zwischen Nutzern und Match
+
+- MiCompañero ist eine Plattform, die Tierhalter miteinander in Kontakt bringt. Sie ist nicht Partei von Vereinbarungen, Deckakten, Verkäufen, Spaziergängen, Treffen oder Geschäften zwischen Nutzern und garantiert weder die Identität noch die Ehrlichkeit oder das Verhalten eines Nutzers.
+- Jeder Nutzer ist allein verantwortlich für seine Entscheidungen, für Gesundheit und Wohlergehen seiner Tiere, für die von ihm getroffenen Vereinbarungen und für die Risiken jedes Treffens. Wir empfehlen, die andere Person zu überprüfen, sich an öffentlichen Orten zu treffen und den Gesundheitszustand des Tieres vor jeder Paarung oder jedem Spaziergang von einem Tierarzt prüfen zu lassen.
+- Es ist untersagt, Match für den Verkauf von Tieren, die Forderung eines Entgelts für die Deckung, gewinnorientierte Zucht, Belästigung oder die Weitergabe von Kontaktdaten zum Abschluss von Geschäften außerhalb der App zu nutzen. Inhalte, die gegen diese Regeln verstoßen, können ausgeblendet oder gelöscht werden, und das Konto kann gesperrt werden.
+- Nutzer können Beiträge, Nachrichten und Profile in der App melden. MiCompañero prüft die Meldungen, kann Inhalte vorsorglich ausblenden und Maßnahmen ergreifen (Verwarnungen, Sperrung des Zugangs zu Match oder des Kontos). Moderationsentscheidungen werden in gutem Glauben getroffen und garantieren kein bestimmtes Ergebnis.
+- Soweit gesetzlich zulässig und ohne unabdingbare Verbraucherrechte auszuschließen, haftet MiCompañero nicht für Schäden, Verluste, Verletzungen, Krankheiten, Pflichtverletzungen oder sonstige Nachteile, die aus der Interaktion zwischen Nutzern entstehen.
+- Beiträge und Nachrichten liegen in der Verantwortung desjenigen, der sie verfasst. Falsche Angaben, Daten Dritter oder Fotos, die nicht das eigene Tier des Nutzers zeigen, dürfen nicht veröffentlicht werden.
+- Wer nicht volljährig im Sinne der Geschäftsfähigkeit ist, darf Match nicht nutzen. Mit der Nutzung von Match bestätigt der Nutzer, dass er volljährig ist.
+
+## 12. Anwendbares Recht und Kontakt
 
 Diese Bedingungen unterliegen den Gesetzen von Peru und den Gerichten von Lima. Kontakt: ivanlacunza0872@gmail.com · El Polo 1050, Monterrico, Santiago de Surco, Lima, Perú.

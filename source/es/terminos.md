@@ -54,6 +54,16 @@ En la medida en que la ley lo permita, MiCompañero no responde por daños indir
 
 Podemos modificar estos términos. Te avisaremos dentro de la aplicación y las nuevas condiciones aplican desde esa fecha.
 
-## 11. Ley aplicable y contacto
+## 11. Interacciones entre usuarios y Match
+
+- MiCompañero es una plataforma que pone en contacto a dueños de mascotas. No es parte de ningún acuerdo, cruce, venta, paseo, encuentro o transacción entre usuarios, y no garantiza la identidad, la honestidad ni el comportamiento de ningún usuario.
+- Cada usuario es el único responsable de sus decisiones, de la salud y bienestar de sus mascotas, de los acuerdos que hace y de los riesgos de cualquier encuentro. Recomendamos verificar a la otra persona, encontrarse en lugares públicos y revisar la salud de la mascota con un veterinario antes de cualquier cruce o paseo.
+- Está prohibido usar Match para venta de animales, cobro por monta, criaderos con fines de lucro, acoso, o compartir datos de contacto para cerrar operaciones fuera de la app. El contenido que incumpla estas reglas puede ser ocultado o eliminado, y la cuenta puede ser suspendida.
+- Los usuarios pueden denunciar publicaciones, mensajes y perfiles desde la app. MiCompañero revisará las denuncias, puede ocultar contenido de forma preventiva y aplicar medidas (advertencias, suspensión del acceso a Match o de la cuenta). Las decisiones de moderación se toman de buena fe y no constituyen garantía de resultado.
+- En la medida que la ley lo permita y sin excluir derechos irrenunciables de los consumidores, MiCompañero no responde por daños, pérdidas, lesiones, enfermedades, incumplimientos ni cualquier otro perjuicio derivado de la interacción entre usuarios.
+- Las publicaciones y mensajes son responsabilidad de quien los escribe. No se debe publicar información falsa, datos de terceros ni fotografías que no sean de la mascota del usuario.
+- Quienes no sean de edad legal para contratar no pueden usar Match. Al usar Match el usuario confirma que es mayor de edad.
+
+## 12. Ley aplicable y contacto
 
 Estos términos se rigen por las leyes de Perú y los tribunales de Lima. Contacto: ivanlacunza0872@gmail.com · El Polo 1050, Monterrico, Santiago de Surco, Lima, Perú.

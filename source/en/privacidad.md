@@ -49,7 +49,7 @@ We use providers that process data on our behalf:
 - **Google AdMob** (ads on the free plan).
 - **Culqi** (store and appointment payments, when active). [CONFIRM]
 
-Other users only see what you decide to show: on Match, the owner's first name, the pet's public data and, once you match, the messages they exchange.
+Other users only see what you decide to show: on Match, the owner's first name, the pet's public data and, once you match, the messages they exchange. Other users see your first name and your pet's public data and photos, and messages are stored to allow moderation and reports, and are reviewed only when someone reports them or when required by law.
 
 ## 5. Where your data is
 

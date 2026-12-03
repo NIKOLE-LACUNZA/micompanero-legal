@@ -49,7 +49,7 @@ Ci avvaliamo di fornitori che trattano i dati per nostro conto:
 - **Google AdMob** (annunci nel piano gratuito).
 - **Culqi** (pagamenti dello store e degli appuntamenti, quando attivi). [DA CONFERMARE]
 
-Gli altri utenti vedono solo ciò che Lei decide di mostrare: in Match, il nome di battesimo del proprietario, i dati pubblici dell'animale e, in caso di match, i messaggi scambiati.
+Gli altri utenti vedono solo ciò che Lei decide di mostrare: in Match, il nome di battesimo del proprietario, i dati pubblici dell'animale e, in caso di match, i messaggi scambiati. Gli altri utenti vedono il nome di battesimo del proprietario e i dati pubblici e le foto dell'animale; i messaggi vengono conservati per consentire la moderazione e le segnalazioni e sono esaminati solo quando qualcuno li segnala o per obbligo di legge.
 
 ## 5. Dove si trovano i dati
 

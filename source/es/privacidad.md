@@ -49,7 +49,7 @@ Usamos proveedores que tratan datos por nuestra cuenta:
 - **Google AdMob** (anuncios en el plan gratuito).
 - **Culqi** (pagos de la tienda y citas, cuando estén activos). [CONFIRMAR]
 
-Otros usuarios solo ven lo que decides mostrar: en Match, nombre de pila del dueño, datos públicos de la mascota y, al hacer match, los mensajes que intercambian.
+Otros usuarios solo ven lo que decides mostrar: en Match, nombre de pila del dueño, datos públicos de la mascota y, al hacer match, los mensajes que intercambian. Los demás usuarios ven tu nombre de pila y los datos públicos y fotos de la mascota, y los mensajes se guardan para permitir la moderación y las denuncias, revisándose solo cuando alguien los denuncia o por requerimiento legal.
 
 ## 5. Dónde están tus datos
 
